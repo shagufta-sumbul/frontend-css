@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hill Stations in India</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #e8f0e8;
+            margin: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: darkgreen;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: gray;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .card {
+            background-color: white;
+            width: 30%;
+            border: 1px solid gray;
+            padding-bottom: 15px;
+            box-sizing: border-box;
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .card h2 {
+            padding-left: 15px;
+            color: darkgreen;
+        }
+
+        .card p {
+            padding: 0 15px;
+            color: #555;
+        }
+
+        .card button {
+            margin-left: 15px;
+            padding: 8px 15px;
+            background-color: darkgreen;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            color: gray;
+        }
+
+        /* Tablet: 2 cards per row */
+        @media (max-width: 768px) {
+            .card {
+                width: 45%;
+            }
+        }
+
+        /* Mobile: 1 card per row */
+        @media (max-width: 480px) {
+            .card {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Top Hill Stations in India</h1>
+
+    <p class="subtitle">
+        Explore some of the most beautiful hill stations in India.
+    </p>
+
+    <div class="container">
+
+        <div class="card">
+            <img src="https://picsum.photos/id/1018/500/300" alt="Manali">
+
+            <h2>Manali</h2>
+
+            <p>
+                Manali is a beautiful hill station in Himachal Pradesh.
+                It is famous for snow-covered mountains, valleys
+                and adventure activities.
+            </p>
+
+            <button>Read More</button>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/id/1015/500/300" alt="Shimla">
+
+            <h2>Shimla</h2>
+
+            <p>
+                Shimla is the capital of Himachal Pradesh.
+                It is popular for its pleasant weather,
+                beautiful views and colonial buildings.
+            </p>
+
+            <button>Read More</button>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/id/1036/500/300" alt="Darjeeling">
+
+            <h2>Darjeeling</h2>
+
+            <p>
+                Darjeeling is located in West Bengal.
+                It is famous for its tea gardens,
+                green hills and beautiful Himalayan views.
+            </p>
+
+            <button>Read More</button>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Explore India and Enjoy Nature!</p>
+    </footer>
+
+</body>
+</html>
